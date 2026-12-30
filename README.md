@@ -1,7 +1,7 @@
 # flowers made of "i love you"
 
 Glowing flowers built only from letters. Every petal, leaf and cloud says "i love you" in up to 18 languages.
-Written in Python, no 3D software. Videos: [@pythvisuals](https://www.instagram.com/pythvisuals/)
+Written in Python, no 3D software. 
 
 | file | film |
 |---|---|
